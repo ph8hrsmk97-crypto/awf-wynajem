@@ -227,7 +227,7 @@ const FACILITIES = [
     tags: ['Gimnastyka'], features: ['sala do korektywy w budynku nr 1 – po remoncie', 'sala nr 63 w budynku nr 20'],
     photos: [], url: null, extras: [],
     options: [
-      { id: 'b1', purpose: 'trening', kind: 'hour', label: 'Sala do korektywy (bud. nr 1, po remoncie)', rate: 130 },  /* 65 → 130 zł, decyzja Kanclerza 19.11.2026 */
+      { id: 'b1', purpose: 'trening', kind: 'hour', label: 'Sala do korektywy (bud. nr 1, po remoncie)', rate: 65 },  /* 130 zł cofnięte do 65 zł, decyzja Kanclerza 07.12.2026 */
       { id: 'b20', purpose: 'trening', kind: 'hour', label: 'Sala nr 63 (bud. nr 20)', rate: 50 }
     ]
   },
@@ -383,7 +383,7 @@ const EXTRAS = [
   { id: 'maty', group: 'gear', label: 'Maty zabezpieczające parkiet', price: 6, unit: 'zł/m²/dzień', per: 'day', qtyLabel: 'm²', max: 200 },
   { id: 'krzesla', group: 'gear', label: 'Krzesła standard (drewniane)', price: 6, unit: 'zł/szt./dzień', per: 'day', qtyLabel: 'szt.', max: 100 },
   { id: 'krzesla-iso', group: 'gear', label: 'Krzesła tapicerowane (ISO)', price: 12, unit: 'zł/szt./dzień', per: 'day', qtyLabel: 'szt.', max: 160 },
-  { id: 'lawy', group: 'gear', label: 'Ławy szkolne', price: 6, unit: 'zł/szt./dzień', per: 'day', qtyLabel: 'szt.', max: 50 },
+  { id: 'lawy', group: 'gear', label: 'Ławy szkolne', price: 12,  /* 6 → 12 zł, decyzja Kanclerza 07.12.2026 */ unit: 'zł/szt./dzień', per: 'day', qtyLabel: 'szt.', max: 50 },
   { id: 'stoly', group: 'gear', label: 'Stoły cateringowe', price: 15, unit: 'zł/szt./dzień', per: 'day', qtyLabel: 'szt.', max: 20 },
   { id: 'podest', group: 'gear', label: 'Podest/scena, moduł 1 × 2 m', price: 25, unit: 'zł/szt./dzień', per: 'day', qtyLabel: 'szt.', max: 16 },
 
@@ -408,7 +408,7 @@ const EXTRAS = [
   { id: 'stend', group: 'promo', label: 'Stendy (rollup, potykacz, wind)', price: 50, unit: 'zł/szt./tydzień', per: 'once', qtyLabel: 'szt. × tyg.', max: 50 },
   { id: 'hostessy', group: 'promo', label: 'Hostessy najemcy (do 2 osób)', price: 150, unit: 'zł/dzień', per: 'day', flag: true },
   { id: 'sampling', group: 'promo', label: 'Degustacja lub sampling (do 2 osób obsługi)', price: 150, unit: 'zł/dzień', per: 'day', flag: true },
-  { id: 'stoisko', group: 'promo', label: 'Stoisko promocyjne do 2 m² (do 2 osób obsługi)', price: 300, unit: 'zł/dzień', per: 'day', flag: true }
+  { id: 'stoisko', group: 'promo', label: 'Stoisko promocyjne do 2 m² (do 2 osób obsługi)', price: 350,  /* 300 → 350 zł, decyzja Kanclerza 07.12.2026 */ unit: 'zł/dzień', per: 'day', flag: true }
 ];
 
 const EXTRA_GROUPS = {

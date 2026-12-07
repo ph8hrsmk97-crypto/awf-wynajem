@@ -4,6 +4,15 @@
 > Repozytorium zawiera już wersję produkcyjną: lokalne czcionki (`fonts/`), `concept: false`, bez blokady indeksowania,
 > z poprawionymi zakresami `unicode-range` oraz nowymi plikami poniżej. Wystarczy podmienić pliki na serwerze.
 
+## Zmiany z 2026-12-07 – ceny (uwagi Działu Sprzedaży)
+
+Do podmiany na serwerze: **tylko `data.js`**, potem wyczyścić pamięć podręczną Cloudflare.
+
+- Ławy szkolne: 6 → **12 zł**/szt./dzień.
+- Stoisko promocyjne: 300 → **350 zł**/dzień.
+- Sala do korektywy w budynku nr 1: z powrotem **65 zł/h** (130 zł cofnięte).
+- Zapytania nadal idą na wynajem@awf.edu.pl. Przekierowanie z tej skrzynki na skrzynki pracownic ustawia IT.
+
 ## Zmiany z 2026-11-23 – wysyłka zapytania z poczty klienta (bez skryptu na serwerze)
 
 Pliki: `index.html`, `app.js`, `data.js`, `i18n.js`. Po wgraniu wyczyścić cache Cloudflare.
@@ -36,7 +45,7 @@ Pliki: `index.html`, `app.js`, `data.js`, `i18n.js`, `deklaracja-dostepnosci.htm
 - opisy obiektów: Hala Gier – budynek nr 1; SG 1 bez piłki ręcznej i futsalu; Hala LA z futsalem; usunięta Sala Tańca (bud. 4);
   judo i zapasy jako dwie sale; Pawilon 42 – sale A–D (A i B – sale tańca, bez sali E); poligon bez dostępu do wody,
 - usługi dodatkowe: bez szatni (są w cenie najmu), pozycja „Dodatkowe szatnie lub pomieszczenia – do ustalenia”,
-  bilet „One Shot” 25 zł i karta jednodniowa 100 zł (tylko przy najmie), nowe ceny: korektywa bud. 1 – 130 zł/h,
+  bilet „One Shot” 25 zł i karta jednodniowa 100 zł (tylko przy najmie), nowe ceny: korektywa bud. 1 – 130 zł/h (07.12 cofnięte do 65 zł),
 - nowy cel „Promocja na terenie AWF” (bez najmu obiektu),
 - kilka obiektów w jednym zapytaniu („+ Dodaj kolejny obiekt do zapytania”),
 - formularz: przycisk „Wyślij zapytanie e-mailem” (mailto na wynajem@awf.edu.pl), kopiowanie jako zapas, informacja RODO pod formularzem.
@@ -113,7 +122,7 @@ Pliki `.md` to dokumentacja i nie muszą trafić na serwer.
 | 6 | Szkolenie → Budynek nr 25 → Pakiet dwóch sal → Najem na cały dzień, 2 dni | 1 680 × 2 = **3 360,00 zł** |
 | 7 | Formularz zapytania: wypełnić pola, „Przygotuj zapytanie do wysłania” | treść z terminami, kosztorysem i zastrzeżeniem; „Wyślij zapytanie e-mailem” otwiera wiadomość na wynajem@awf.edu.pl; działa kopiowanie |
 | 7a | Treningi → Sala judo lub sala zapasów → „+ Dodaj kolejny obiekt do zapytania” → Hala Gier → „Wypełnij zapytanie” | treść z dwiema pozycjami, kwotą każdej pozycji i sumą |
-| 7b | Cel „Promocja na terenie AWF” → 1 dzień → stoisko promocyjne | bez wyboru obiektu; **300,00 zł** |
+| 7b | Cel „Promocja na terenie AWF” → 1 dzień → stoisko promocyjne | bez wyboru obiektu; **350,00 zł** |
 | 8 | Przełącznik EN | wszystkie teksty, nazwy obiektów i treść zapytania po angielsku |
 
 ## Deklaracja dostępności – co uzupełnić (koordynator ds. dostępności)
